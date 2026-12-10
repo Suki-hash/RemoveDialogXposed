@@ -1,0 +1,5 @@
+上传完这些文件后，请手动删除仓库里的这两个旧文件：
+- RemoveDialogXposed.zip
+- RemoveDialogXposed (1).zip
+
+它们已经不再需要了。
